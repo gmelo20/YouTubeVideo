@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\byu\YouTubeVideo\bin\Debug\net10.0\YouTubeVideo.exe
+C:\Users\Dell\Desktop\byu\YouTubeVideo\bin\Debug\net10.0\YouTubeVideo.deps.json
+C:\Users\Dell\Desktop\byu\YouTubeVideo\bin\Debug\net10.0\YouTubeVideo.runtimeconfig.json
+C:\Users\Dell\Desktop\byu\YouTubeVideo\bin\Debug\net10.0\YouTubeVideo.dll
+C:\Users\Dell\Desktop\byu\YouTubeVideo\bin\Debug\net10.0\YouTubeVideo.pdb
+C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\YouTubeVideo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\YouTubeVideo.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\YouTubeVideo.AssemblyInfo.cs
+C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\YouTubeVideo.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\YouTubeVideo.dll
+C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\refint\YouTubeVideo.dll
+C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\YouTubeVideo.pdb
+C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\YouTubeVideo.genruntimeconfig.cache
+C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\ref\YouTubeVideo.dll
