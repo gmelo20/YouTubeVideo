@@ -2,8 +2,7 @@ using System.Collections.Generic;
 
 namespace YouTubeVideos
 {
-    public class Video
-    {
+    public class Video {
         public string Title { get; set; }
         public string Author { get; set; }
         public int DurationSeconds { get; set; }

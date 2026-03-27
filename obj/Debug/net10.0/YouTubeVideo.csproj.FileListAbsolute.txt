@@ -12,3 +12,4 @@ C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\refint\YouTubeVideo.dll
 C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\YouTubeVideo.pdb
 C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\YouTubeVideo.genruntimeconfig.cache
 C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\ref\YouTubeVideo.dll
+C:\Users\Dell\Desktop\byu\YouTubeVideo\obj\Debug\net10.0\YouTubeVideo.sourcelink.json
